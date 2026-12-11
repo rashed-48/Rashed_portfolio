@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rashedul Islam</title>
+<meta name="claude:search" content="A dark navy personal portfolio website for a software engineer, opening with a large gradient name and a glowing terminal window that types out an introduction. It lists projects as illustrated, colour-coded cards with tech stacks and measured results, then experience, skills, competitive programming stats, achievements, education and contact links. Also called a developer portfolio, personal site or online resume.">
+<meta name="description" content="Rashedul Islam, final-year CSE student at MIST, Dhaka. Builds LLM agents, Android apps, web platforms and IoT systems end to end. Competitive programmer.">
+<meta property="og:title" content="Rashedul Islam, software engineer">
+<meta property="og:description" content="LLM agents, Android, web and IoT systems built end to end. Final-year CSE at MIST, Dhaka.">
+<meta name="theme-color" content="#0a1222">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1222'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' text-anchor='middle' fill='%237cc4ff'%3ERI%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1222;--bg2:#0d172b;--card:#111d34;--line:#1f2d4a;--ink:#e8eef8;--mut:#9aabc6;--dim:#6d7f9e;--acc:#7cc4ff;--acc2:#ff8a73;--cy:#5eead4;--grad:linear-gradient(100deg,#ffffff 10%,#9fd6ff 50%,#5eead4 95%);--ok:#7fe0b4;
+--h:"Space Grotesk",system-ui,sans-serif;--b:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--m:"JetBrains Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--b);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--h);line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(34px,5vw,58px);font-weight:700;letter-spacing:-.025em}
+h2 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,110px);padding-inline:max(5vw,18px)}
+.lede{color:var(--mut);max-width:62ch;margin-top:14px;font-size:17px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--acc);color:#04101f;padding:8px 14px;border-radius:8px;z-index:99}
+.skip:focus{left:12px}
+
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(rgba(124,196,255,.10) 1px,transparent 1.2px);background-size:30px 30px;-webkit-mask-image:linear-gradient(#000,transparent 85%);mask-image:linear-gradient(#000,transparent 85%)}
+.cg{position:fixed;left:0;top:0;width:560px;height:560px;margin:-280px 0 0 -280px;border-radius:50%;background:radial-gradient(closest-side,rgba(124,196,255,.07),transparent);pointer-events:none;z-index:0;opacity:0;transition:opacity .6s}
+.au{position:absolute;border-radius:50%;pointer-events:none}
+.au1{width:760px;height:760px;top:-300px;right:-200px;background:radial-gradient(closest-side,rgba(47,107,255,.32),transparent 70%);animation:fa 18s ease-in-out infinite alternate}
+.au2{width:620px;height:620px;top:60px;left:-260px;background:radial-gradient(closest-side,rgba(34,211,238,.16),transparent 70%);animation:fb 22s ease-in-out infinite alternate}
+@keyframes fa{to{transform:translate(-120px,80px) scale(1.12)}}
+@keyframes fb{to{transform:translate(140px,-40px) scale(.9)}}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+/* progress + nav */
+#prog{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,#2f6bff,var(--acc),var(--cy));transform-origin:0 50%;transform:scaleX(0);z-index:60}
+nav{position:sticky;top:0;z-index:50;background:rgba(10,18,34,.78);backdrop-filter:saturate(140%) blur(12px);-webkit-backdrop-filter:saturate(140%) blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+nav.sc{border-bottom-color:var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,18px);max-width:none}
+.mark{display:flex;align-items:center;gap:10px;color:var(--ink);font:700 16px var(--h);flex:none}
+.mark:hover{text-decoration:none}
+.mark i{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#2f6bff,#5eead4);font:700 14px var(--h);color:#04101f;font-style:normal}
+.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{flex:none;color:var(--mut);font-size:14.5px;padding:10px 12px;border-radius:8px;position:relative;transition:color .2s}
+.links a:hover{color:var(--ink);text-decoration:none}
+.links a.on{color:var(--ink)}
+.links a::after{content:"";position:absolute;left:12px;right:12px;bottom:5px;height:1px;background:var(--acc);transform:scaleX(0);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.links a.on::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:10px 18px;border-radius:10px;font:600 15px var(--b);border:1px solid var(--line);color:var(--ink);background:var(--card);transition:transform .25s,border-color .25s,background .25s;white-space:nowrap}
+.btn:hover{text-decoration:none;border-color:var(--acc);transform:translateY(-2px)}
+.btn.pri{background:linear-gradient(100deg,#7cc4ff,#5eead4);color:#04101f;border-color:transparent;box-shadow:0 10px 30px -12px rgba(94,234,212,.6)}
+.btn.pri:hover{box-shadow:0 14px 36px -10px rgba(124,196,255,.75);border-color:transparent}
+.btn svg{width:17px;height:17px;flex:none}
+nav .btn{min-height:40px;padding:8px 14px;font-size:14px;flex:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding-top:clamp(40px,7vw,90px);padding-bottom:clamp(56px,7vw,96px)}
+.hero .bgnet{position:absolute;inset:-10% -10% auto auto;width:min(900px,120%);opacity:.6;pointer-events:none;animation:drift 30s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(-40px,30px)}}
+
+.hgrid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(32px,5vw,64px);align-items:center}
+.hi .tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--mut);border:1px solid var(--line);border-radius:99px;padding:6px 14px 6px 10px;background:rgba(17,29,52,.6)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(127,224,180,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(127,224,180,0)}100%{box-shadow:0 0 0 0 rgba(127,224,180,0)}}
+.hi h1{font-size:clamp(52px,8vw,104px);font-weight:700;margin-top:24px;letter-spacing:-.045em;line-height:.95}
+.hi h1 span{display:block;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hi .role{font:500 clamp(18px,2vw,23px)/1.35 var(--h);color:var(--ink);margin-top:20px}
+.hi .role b{font-weight:600;color:var(--acc)}
+.hi .lede{margin-top:16px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.soc{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.soc a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:44px;padding:0 12px;border-radius:10px;color:var(--mut);font-size:14px;transition:color .2s,background .2s}
+.soc a:hover{color:var(--ink);background:var(--card);text-decoration:none}
+.soc svg{width:18px;height:18px}
+
+/* terminal */
+.tw{position:relative;border-radius:18px;padding:1.5px;background:conic-gradient(from var(--a),rgba(124,196,255,.15),#7cc4ff,#5eead4,rgba(124,196,255,.15) 40%,rgba(124,196,255,.15));animation:spin 8s linear infinite;box-shadow:0 40px 120px -40px rgba(47,107,255,.55);transform:perspective(1200px) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes spin{to{--a:360deg}}
+.term{border-radius:16.5px;background:linear-gradient(180deg,#101c34,#0a1324);overflow:hidden}
+.tbar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.015)}
+.tbar b{width:11px;height:11px;border-radius:50%;background:#2a3958}
+.tbar b:nth-child(1){background:#ff6b6b}.tbar b:nth-child(2){background:#f5c451}.tbar b:nth-child(3){background:#5fd38a}
+.tbar span{margin-left:10px;font:13px var(--m);color:var(--dim)}
+.tbody{padding:20px 22px 24px;font:14.5px/1.75 var(--m);color:var(--ink)}
+.tbody p{white-space:pre-wrap;overflow-wrap:anywhere}
+.tbody .c .pr{color:var(--acc2)}
+.tbody .c .pa{color:var(--acc)}
+.tbody .o{color:var(--mut);margin-bottom:10px}
+.tbody .o em{font-style:normal;color:var(--ok)}
+.tbody .o strong{font-weight:500;color:var(--ink)}
+.tbody .hide{visibility:hidden}
+.cur{display:inline-block;width:.6em;height:1.15em;vertical-align:-.2em;background:var(--acc);margin-left:2px;animation:blink 1.05s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* figures */
+.figs{border-block:1px solid var(--line);background:rgba(13,23,43,.75);position:relative}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fig{padding:28px max(2vw,14px);border-left:1px solid var(--line)}
+.fig:first-child{border-left:0}
+.fig b{display:block;font:700 clamp(34px,4.2vw,52px)/1 var(--h);letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fig b small{font-size:.5em;color:var(--acc);margin-left:2px}
+.fig>span{display:block;color:var(--mut);font-size:14.5px;margin-top:10px;line-height:1.45}
+
+/* marquee */
+.mq{overflow:hidden;padding:22px 0;border-bottom:1px solid var(--line);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mq .tr{display:flex;width:max-content;gap:44px;animation:mq 46s linear infinite}
+.mq:hover .tr{animation-play-state:paused}
+.mq span{font:500 clamp(18px,2vw,24px) var(--h);color:#5a6e91;white-space:nowrap;display:flex;align-items:center;gap:44px}
+.mq span::after{content:"";width:7px;height:7px;border-radius:2px;background:linear-gradient(135deg,#7cc4ff,#5eead4);transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* section head */
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:clamp(32px,4vw,52px)}
+.sh .lede{margin-top:12px}
+.kick{display:flex;align-items:center;gap:10px;color:var(--acc);font:600 14.5px var(--b);margin-bottom:14px}
+.kick::before{content:"";width:28px;height:2px;border-radius:2px;background:linear-gradient(90deg,#2f6bff,var(--cy))}
+
+/* projects */
+.pgrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.card{--p:clamp(22px,2.4vw,30px);--c:#7cc4ff;position:relative;grid-column:span 3;display:flex;flex-direction:column;padding:var(--p);border-radius:16px;border:1px solid var(--line);background:var(--card);overflow:hidden;transition:transform .45s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .45s}
+.card.w{grid-column:span 6}
+.card.t3{grid-column:span 2}
+.card::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--c) 14%,transparent),transparent 60%);opacity:0;transition:opacity .4s;pointer-events:none}
+.card:hover{transform:translateY(-6px);border-color:color-mix(in srgb,var(--c) 55%,var(--line));box-shadow:0 24px 60px -30px rgba(0,0,0,.8)}
+.card:hover::before{opacity:1}
+.card .top{display:flex;justify-content:space-between;align-items:start;gap:14px}
+.card .ctx{font-size:13.5px;color:var(--c);margin-bottom:8px;font-weight:500}
+.art{position:relative;margin:calc(-1*var(--p)) calc(-1*var(--p)) 24px;height:170px;overflow:hidden;color:var(--c);background:radial-gradient(120% 140% at 80% 0%,color-mix(in srgb,var(--c) 26%,transparent),transparent 60%),linear-gradient(180deg,color-mix(in srgb,var(--c) 10%,#0d1830),#0f1b31);border-bottom:1px solid color-mix(in srgb,var(--c) 22%,var(--line))}
+.art svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover .art svg{transform:scale(1.05)}
+.art .dr{stroke-dasharray:600;stroke-dashoffset:0}
+.js .card:not(.in) .art .dr{stroke-dashoffset:600}
+.js .card.in .art .dr{transition:stroke-dashoffset 2.2s cubic-bezier(.2,.7,.2,1) .3s}
+.c1{--c:#5eead4}.c2{--c:#ff8a73}.c3{--c:#7cc4ff}.c4{--c:#fbbf24}.c5{--c:#a5b4fc}
+.card .when{flex:none;font:13px var(--m);color:var(--dim);padding-top:2px}
+.card h3{font-size:clamp(21px,2vw,25px)}
+.card h3 .sub{display:block;font:500 15.5px/1.4 var(--b);color:var(--mut);margin-top:6px;letter-spacing:0}
+.card .txt{color:#c3cfe2;margin-top:16px;font-size:15.5px}
+.card .txt li{position:relative;padding-left:18px;margin-top:9px}
+.card .txt li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:6px;border-radius:2px;background:var(--c);opacity:.7}
+.card.w .body{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);margin-top:4px}
+.met{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:12px;margin-top:20px}
+.card.w .met{margin-top:16px;align-content:start}
+.met div{border:1px solid var(--line);border-radius:12px;padding:14px;background:rgba(10,18,34,.45)}
+.met b{display:block;font:700 25px/1.05 var(--h);color:var(--c);letter-spacing:-.02em}
+.met span{display:block;font-size:13.5px;color:var(--mut);margin-top:6px;line-height:1.35}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-top:auto;padding-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips span{font:13px var(--m);color:#c6d4ea;background:color-mix(in srgb,var(--c,#7cc4ff) 8%,transparent);border:1px solid color-mix(in srgb,var(--c,#7cc4ff) 20%,transparent);padding:4px 10px;border-radius:7px}
+.plinks{display:flex;gap:6px}
+.plinks a{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 12px;border-radius:9px;font-size:14.5px;font-weight:500;color:var(--ink);border:1px solid var(--line);transition:border-color .25s,color .25s}
+.plinks a:hover{border-color:var(--c);color:var(--c);text-decoration:none}
+.plinks svg{width:15px;height:15px}
+
+/* experience */
+.xgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,70px)}
+.tl{position:relative;padding-left:28px}
+.tl::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--acc),var(--line) 70%)}
+.tl li{position:relative;padding-bottom:34px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-28px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+.tl .d{font:13px var(--m);color:var(--dim)}
+.tl h3{margin-top:6px;font-size:20px}
+.tl .org{color:var(--acc);font-weight:500;margin-top:4px;font-size:15.5px}
+.tl p.x{color:#c3cfe2;margin-top:10px;font-size:15.5px}
+.tl p.x+p.x{margin-top:8px}
+.tl a.gh{display:inline-flex;gap:6px;align-items:center;margin-top:10px;font-size:14px}
+
+/* skills */
+.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sk{padding:24px;border-radius:16px;border:1px solid var(--line);background:var(--card);transition:border-color .35s}
+.sk:hover{border-color:#2e4470;transform:translateY(-3px)}
+.sk{transition:border-color .35s,transform .45s cubic-bezier(.2,.7,.2,1)}
+.sk h3{font-size:17px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.sk h3 svg{width:20px;height:20px;color:var(--acc);flex:none}
+.sk .chips span{font-family:var(--b);font-size:14px}
+
+/* problem solving */
+.ps{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px}
+.panel{padding:clamp(22px,2.6vw,32px);border-radius:16px;border:1px solid var(--line);background:var(--card)}
+.judge{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:baseline;padding:18px 0;border-top:1px solid var(--line)}
+.judge:first-of-type{border-top:0;padding-top:4px}
+.judge h3{font-size:18px}
+.judge .n{font:800 30px/1 var(--h);text-align:right}
+.judge .n small{display:block;font:500 13px var(--b);color:var(--mut);margin-top:4px}
+.judge .meta{color:var(--mut);font-size:14.5px}
+.judge .meta a{font:13.5px var(--m)}
+.bar{grid-column:1/-1;height:8px;border-radius:9px;background:#18264175;overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#3f8ee0,var(--acc));width:var(--w);transform-origin:0 50%;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.js .bar:not(.in) i{transform:scaleX(0)}
+.stars{color:#f5c451;letter-spacing:2px}
+.ach li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:13px 0;border-top:1px solid var(--line);color:#c3cfe2;font-size:15.5px}
+.ach li:first-child{border-top:0;padding-top:2px}
+.ach svg{width:20px;height:20px;color:var(--acc);margin-top:2px}
+.ach strong{color:var(--ink);font-weight:600}
+
+/* education */
+.edu{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px}
+.edu .panel h3{font-size:22px}
+.edu .d{font:13px var(--m);color:var(--dim);margin-bottom:8px;display:block}
+.edu .org{color:var(--acc);margin-top:6px;font-weight:500}
+.edu .chips{margin-top:18px}
+.edu .chips span{font-family:var(--b);font-size:13.5px}
+.edu .sm+.sm{margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
+.edu .sm h3{font-size:17px}
+.edu .sm p{color:var(--mut);font-size:15px;margin-top:4px}
+.certs{margin-top:6px}.ch{margin:28px 0 0;font:600 15px var(--b);color:var(--mut)}
+.certs li{padding:12px 0;border-top:1px solid var(--line);font-size:15px;color:#c3cfe2}
+.certs li span{display:block;color:var(--dim);font-size:13.5px;margin-top:2px}
+
+/* contact */
+.contact{background:linear-gradient(180deg,var(--bg),#0c1730);border-top:1px solid var(--line);position:relative;overflow:hidden}
+.contact .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.contact h2{font-size:clamp(34px,5vw,56px)}
+.clist{display:grid;gap:10px}
+.clist a{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);transition:border-color .3s,transform .3s}
+.clist a:hover{border-color:var(--acc);transform:translateX(4px);text-decoration:none}
+.clist svg{width:20px;height:20px;color:var(--acc);flex:none}
+.clist small{display:block;color:var(--mut);font-size:13.5px}
+.clist span{overflow-wrap:anywhere}
+.clist .arr{margin-left:auto;color:var(--dim);transition:color .3s}
+.clist a:hover .arr{color:var(--acc)}
+footer{padding:26px max(5vw,18px);border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+.js .card.rv.in{transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms),transform .45s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .45s}
+
+@media(max-width:980px){
+ .hgrid,.xgrid,.ps,.edu,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .card,.card.t3{grid-column:span 6}
+ .card.w .body{grid-template-columns:minmax(0,1fr)}
+ .sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fig:nth-child(3){border-left:0}
+ .fig:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media(max-width:720px){
+ nav .links{display:none}
+ nav .btn{margin-left:auto}
+}
+@media(max-width:560px){
+ .art{height:120px}
+ .sgrid{grid-template-columns:minmax(0,1fr)}
+ .tbody{font-size:13px;padding:16px}
+ .hi h1{font-size:58px}
+ .card .top{flex-direction:column;gap:4px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ .js .rv{opacity:1;transform:none}
+ .js .bar:not(.in) i{transform:none}
+}
+@media print{nav,#prog,.bgnet,.glow,.term{display:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="prog" aria-hidden="true"></div>
+<div class="cg" id="cg" aria-hidden="true"></div>
+
+<nav id="nav" aria-label="Main">
+ <div class="wrap">
+  <a class="mark" href="#top" aria-label="Rashedul Islam, back to top"><i>RI</i><span>Rashedul Islam</span></a>
+  <div class="links">
+   <a href="#projects">Projects</a>
+   <a href="#experience">Experience</a>
+   <a href="#skills">Skills</a>
+   <a href="#solving">Problem solving</a>
+   <a href="#education">Education</a>
+   <a href="#contact">Contact</a>
+  </div>
+  <a class="btn" href="Rashedul_Islam_CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>CV</a>
+ </div>
+</nav>
+
+<main id="main">
+<header class="band hero" id="top">
+ <div class="au au1" aria-hidden="true"></div><div class="au au2" aria-hidden="true"></div>
+ <svg class="bgnet" viewBox="0 0 900 600" aria-hidden="true">
+  <g fill="none" stroke="#7cc4ff" stroke-opacity=".16" stroke-width="1">
+   <path d="M120 120L300 80L470 170L650 90L820 200M300 80L340 260L470 170L560 330L650 90M340 260L200 380L380 470L560 330L760 420L820 200M380 470L520 560M760 420L860 540M200 380L90 300L120 120"/>
+  </g>
+  <g fill="#7cc4ff" fill-opacity=".45">
+   <circle cx="120" cy="120" r="3"/><circle cx="300" cy="80" r="4"/><circle cx="470" cy="170" r="3"/><circle cx="650" cy="90" r="4"/><circle cx="820" cy="200" r="3"/><circle cx="340" cy="260" r="3"/><circle cx="560" cy="330" r="5"/><circle cx="200" cy="380" r="3"/><circle cx="380" cy="470" r="4"/><circle cx="760" cy="420" r="3"/><circle cx="520" cy="560" r="3"/><circle cx="860" cy="540" r="3"/><circle cx="90" cy="300" r="3"/>
+  </g>
+ </svg>
+ <div class="wrap hgrid">
+  <div class="hi">
+   <span class="tag"><span class="dot" aria-hidden="true"></span>Open to software engineering roles</span>
+   <h1><span>Rashedul</span><span>Islam</span></h1>
+   <p class="role"><b>Software engineer</b> · final-year CSE at MIST, Dhaka</p>
+   <p class="lede">I build full systems end to end: an LLM agent on WhatsApp, an Android anti-theft app, a hackathon forecasting engine, a tested web marketplace and voice-driven IoT. Between projects I solve contest problems on Codeforces, VJudge and CodeChef.</p>
+   <div class="cta">
+    <a class="btn pri" href="#projects">See my work<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a>
+    <a class="btn" href="Rashedul_Islam_CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>Download CV</a>
+   </div>
+   <div class="soc">
+    <a href="https://github.com/rashed-48" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 00-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 015.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0012 .5z"/></svg>GitHub</a>
+    <a href="https://www.linkedin.com/in/rashedul-islam-404a45214/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5V9h3zM6.5 7.7a1.7 1.7 0 110-3.5 1.7 1.7 0 010 3.5zM19 19h-3v-4.9c0-1.2 0-2.7-1.6-2.7s-1.9 1.3-1.9 2.6v5h-3V9h2.9v1.4c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.7z"/></svg>LinkedIn</a>
+    <a href="https://codeforces.com/profile/Rashed_islam" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 7.5A1.5 1.5 0 016 9v10.5A1.5 1.5 0 014.5 21h-3A1.5 1.5 0 010 19.5V9a1.5 1.5 0 011.5-1.5zm9-4.5A1.5 1.5 0 0115 4.5v15a1.5 1.5 0 01-1.5 1.5h-3A1.5 1.5 0 019 19.5v-15A1.5 1.5 0 0110.5 3zm9 7.5A1.5 1.5 0 0124 12v7.5a1.5 1.5 0 01-1.5 1.5h-3a1.5 1.5 0 01-1.5-1.5V12a1.5 1.5 0 011.5-1.5z"/></svg>Codeforces</a>
+    <a href="mailto:islamrashed2001@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a>
+   </div>
+  </div>
+
+  <div class="tw"><div class="term" role="img" aria-label="Terminal introduction: Rashedul Islam, CSE at MIST Dhaka. Projects: EkNothi, Pursuit Guard, Assistive IoT, FuelOps, Shelf. 246 problems solved on Codeforces, 236 on VJudge, CodeChef 2 star. Open to software engineering roles.">
+   <div class="tbar" aria-hidden="true"><b></b><b></b><b></b><span>rashed@mist: ~</span></div>
+   <div class="tbody" id="tb" aria-hidden="true">
+    <p class="c"><span class="pr">❯ </span><span class="t">whoami</span></p>
+    <p class="o"><strong>Rashedul Islam</strong>, B.Sc. CSE at MIST, Dhaka (expected June 2027)</p>
+    <p class="c"><span class="pr">❯ </span><span class="t">ls ~/projects</span></p>
+    <p class="o">eknothi/  pursuit-guard/  assistive-iot/  fuelops/  shelf/</p>
+    <p class="c"><span class="pr">❯ </span><span class="t">cat stats.txt</span></p>
+    <p class="o">codeforces <em>246</em> solved · vjudge <em>236</em> solved · codechef <em>2★</em></p>
+    <p class="c"><span class="pr">❯ </span><span class="t">./status --looking-for</span></p>
+    <p class="o"><em>✓</em> software engineering roles</p>
+    <p class="c"><span class="pr">❯ </span><span class="t"></span><span class="cur"></span></p>
+   </div>
+  </div></div>
+ </div>
+</header>
+
+<section class="figs" aria-label="Highlights">
+ <div class="wrap">
+  <div class="fig rv"><b data-n="246">246</b><span>Codeforces problems solved, plus 236 on VJudge</span></div>
+  <div class="fig rv" style="--d:80ms"><b data-n="458">458</b><span>automated tests behind the assistive IoT framework</span></div>
+  <div class="fig rv" style="--d:160ms"><b>Top 50</b><span>of 400+ teams at the BUP CSE Fest 2026 Hackathon</span></div>
+  <div class="fig rv" style="--d:240ms"><b>~<i data-n="7000" style="font-style:normal">7,000</i></b><span>lines of plain Java in Pursuit Guard, no third-party libraries</span></div>
+ </div>
+</section>
+<div class="mq" aria-hidden="true"><div class="tr" id="mq"></div></div>
+
+<section class="band" id="projects">
+ <div class="wrap">
+  <div class="sh rv">
+   <div><p class="kick">Selected work</p><h2><span class="g">Projects</span></h2><p class="lede">Systems I designed and built, with the numbers I measured along the way.</p></div>
+   <a class="btn" href="https://github.com/rashed-48" target="_blank" rel="noopener">All repositories on GitHub</a>
+  </div>
+
+  <div class="pgrid" id="pgrid">
+   <article class="card c1 w rv">
+    <div class="art"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="46" y="30" width="150" height="44" rx="14" fill="currentColor" fill-opacity=".12" stroke-opacity=".55"/>
+<path d="M66 44l12 8-12 8z" fill="currentColor" stroke="none"/><g fill="currentColor" stroke="none" fill-opacity=".85"><rect x="88" y="44" width="3.5" height="16" rx="1.75"/><rect x="95" y="45" width="3.5" height="14" rx="1.75"/><rect x="102" y="48" width="3.5" height="8" rx="1.75"/><rect x="109" y="49" width="3.5" height="6" rx="1.75"/><rect x="116" y="47" width="3.5" height="10" rx="1.75"/><rect x="123" y="47" width="3.5" height="10" rx="1.75"/><rect x="130" y="44" width="3.5" height="16" rx="1.75"/><rect x="137" y="49" width="3.5" height="6" rx="1.75"/><rect x="144" y="43" width="3.5" height="18" rx="1.75"/><rect x="151" y="49" width="3.5" height="6" rx="1.75"/><rect x="158" y="47" width="3.5" height="10" rx="1.75"/><rect x="165" y="48" width="3.5" height="8" rx="1.75"/><rect x="172" y="48" width="3.5" height="8" rx="1.75"/></g>
+<rect x="196" y="84" width="150" height="50" rx="14" fill="currentColor" fill-opacity=".22" stroke-opacity=".7"/>
+<g fill="currentColor" stroke="none" fill-opacity=".75"><rect x="212" y="98" width="108" height="5" rx="2.5"/><rect x="212" y="110" width="84" height="5" rx="2.5"/><rect x="212" y="122" width="56" height="5" rx="2.5"/></g>
+<rect x="296" y="14" width="46" height="58" rx="6" fill="#0d1830" stroke-opacity=".8"/><path d="M306 30h26M306 40h26M306 50h18" stroke-opacity=".6"/><path d="M322 14v12h20" stroke-opacity=".8"/>
+<circle cx="360" cy="40" r="3" fill="currentColor" stroke="none"/><circle cx="30" cy="110" r="2" fill="currentColor" stroke="none" fill-opacity=".6"/></svg></div>
+    <div class="top"><div><p class="ctx">Meta Global AI Developer Hackathon</p><h3>EkNothi<span class="sub">A legal aid agent that lives on WhatsApp</span></h3></div><span class="when">Oct 2026</span></div>
+    <div class="body">
+     <ul class="txt">
+      <li>People send a Bangla voice note or a photo of a legal notice. The agent explains it in plain Bangla, checks their legal aid eligibility and drafts the application for them.</li>
+      <li>A tool-calling agent loop with 7 tools. Law lookup, eligibility and office search run on hand-checked data, not the model, so every cited source is real.</li>
+      <li>Produces a Bangla case-file PDF for the legal aid office, behind a signed WhatsApp webhook, with tests and a Docker deploy.</li>
+     </ul>
+     <div class="met">
+      <div><b>7</b><span>agent tools, grounded in checked data</span></div>
+      <div><b>15</b><span>tests</span></div>
+      <div><b>Voice + photo</b><span>Bangla input over WhatsApp</span></div>
+     </div>
+    </div>
+    <div class="foot"><div class="chips"><span>Python</span><span>FastAPI</span><span>LLM tool calling</span><span>Docker</span></div><div class="plinks"><a href="https://github.com/rashed-48/Eknothi" target="_blank" rel="noopener">Code</a></div></div>
+   </article>
+
+   <article class="card c2 rv">
+    <div class="art"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">
+<g stroke-opacity=".35"><path class="dr" d="M110 75a90 90 0 0190-60M290 75a90 90 0 00-90-60"/><path d="M140 75a60 60 0 0160-40M260 75a60 60 0 00-60-40" stroke-opacity=".5"/></g>
+<rect x="174" y="34" width="52" height="104" rx="10" fill="#0d1830" stroke-opacity=".85"/><rect x="181" y="46" width="38" height="78" rx="4" fill="currentColor" fill-opacity=".08" stroke="none"/><circle cx="200" cy="40" r="1.6" fill="currentColor" stroke="none"/>
+<path d="M200 66l14 5v10c0 9-6 15-14 18-8-3-14-9-14-18V71z" fill="currentColor" fill-opacity=".25"/><path d="M194 82l4 4 8-9" stroke-width="2"/>
+<g fill="currentColor" stroke="none"><circle cx="78" cy="104" r="4"/><circle cx="330" cy="54" r="4"/></g>
+<path d="M82 104C120 120 150 110 174 100M226 70c40-10 70-14 100-16" stroke-dasharray="3 5" stroke-opacity=".6"/>
+<text x="250" y="122" fill="currentColor" stroke="none" font-family="JetBrains Mono,monospace" font-size="11" fill-opacity=".8">LOCATE · LOCK · RING</text></svg></div>
+    <div class="top"><div><p class="ctx">Android · security</p><h3>Pursuit Guard<span class="sub">Anti-theft built for how phones are stolen in Bangladesh</span></h3></div><span class="when">Dec 2026</span></div>
+    <ul class="txt">
+     <li>Alerts by plain SMS sent from the thief's own SIM, front-camera photos after wrong PINs, and remote LOCATE, LOCK, RING and lost-mode commands by SMS or Telegram.</li>
+     <li>Location falls back from GPS to Wi-Fi and tower lookup to an offline OpenCelliD map. A REPORT command sends an evidence-pack PDF for the police.</li>
+     <li>An on-device adb client (mDNS, TLS and SPAKE2 pairing) lets the app grant itself extra permissions through Wireless debugging, with no PC.</li>
+    </ul>
+    <div class="met">
+     <div><b>~7,000</b><span>lines of plain Java</span></div>
+     <div><b>0</b><span>third-party libraries</span></div>
+     <div><b>1–3.6 KB</b><span>WebP face photos, small enough for SMS</span></div>
+    </div>
+    <div class="foot"><div class="chips"><span>Java</span><span>Android SDK</span></div><div class="plinks"><a href="https://github.com/rashed-48/pursuit-guard" target="_blank" rel="noopener">Code</a></div></div>
+   </article>
+
+   <article class="card c3 rv" style="--d:90ms">
+    <div class="art"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><g stroke-opacity=".55"><path class="dr" d="M200 42L105 60"/><path class="dr" d="M200 42L200 108"/><path class="dr" d="M200 42L295 60"/></g><g stroke-opacity=".3"><path d="M105 60L45 30"/><path d="M105 60L40 85"/><path d="M105 60L80 120"/><path d="M200 108L150 140"/><path d="M200 108L200 145"/><path d="M200 108L250 140"/><path d="M295 60L355 30"/><path d="M295 60L360 85"/><path d="M295 60L320 120"/><path d="M295 60L345 135"/></g><circle cx="200" cy="42" r="20" fill="#0d1830"/><circle cx="200" cy="42" r="30" stroke-opacity=".25"/><rect x="195" y="31" width="10" height="16" rx="5" fill="currentColor" stroke="none"/><path d="M190 42a10 10 0 0020 0M200 52v5" /><rect x="94" y="49" width="22" height="22" rx="4" fill="#0d1830"/><rect x="100" y="55" width="10" height="10" rx="1.5" fill="currentColor" fill-opacity=".5" stroke="none"/><rect x="189" y="97" width="22" height="22" rx="4" fill="#0d1830"/><rect x="195" y="103" width="10" height="10" rx="1.5" fill="currentColor" fill-opacity=".5" stroke="none"/><rect x="284" y="49" width="22" height="22" rx="4" fill="#0d1830"/><rect x="290" y="55" width="10" height="10" rx="1.5" fill="currentColor" fill-opacity=".5" stroke="none"/><g fill="currentColor" stroke="none"><circle cx="45" cy="30" r="4.5"/><circle cx="40" cy="85" r="4.5"/><circle cx="80" cy="120" r="4.5"/><circle cx="150" cy="140" r="4.5"/><circle cx="200" cy="145" r="4.5"/><circle cx="250" cy="140" r="4.5"/><circle cx="355" cy="30" r="4.5"/><circle cx="360" cy="85" r="4.5"/><circle cx="320" cy="120" r="4.5"/><circle cx="345" cy="135" r="4.5"/></g></svg></div>
+    <div class="top"><div><p class="ctx">IoT · speech · reliability</p><h3>Assistive IoT Orchestration<span class="sub">A voice-controlled assistive home</span></h3></div><span class="when">Aug – Dec 2026</span></div>
+    <ul class="txt">
+     <li>Faster-Whisper and a sentence-transformer turn a spoken goal like "I'd like to study" into a plan based on the house's state and room layout, run over MQTT on ESP32 nodes.</li>
+     <li>State changes only after the hardware acknowledges each action. Stable command IDs blocked every replayed command from re-actuating a device.</li>
+     <li>Uncertain commands are refused rather than misrouted.</li>
+    </ul>
+    <div class="met">
+     <div><b>3 nodes</b><span>ESP32 boards driving 10 devices</span></div>
+     <div><b>40 / 40</b><span>replayed commands blocked</span></div>
+     <div><b>1.00</b><span>precision on every safety-critical intent</span></div>
+     <div><b>458</b><span>automated tests</span></div>
+    </div>
+    <div class="foot"><div class="chips"><span>Python</span><span>C++</span><span>ESP32</span><span>MQTT</span></div><div class="plinks"><a href="https://rashed-48.github.io/Assistive-orchestration/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/rashed-48/Assistive-orchestration" target="_blank" rel="noopener">Code</a></div></div>
+   </article>
+
+   <article class="card c4 rv">
+    <div class="art"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+<path d="M30 130H370" stroke-opacity=".25"/><path d="M30 46H370" stroke="#ff8a73" stroke-dasharray="4 6" stroke-opacity=".7"/>
+<text x="34" y="40" fill="#ff8a73" stroke="none" font-family="JetBrains Mono,monospace" font-size="10" fill-opacity=".9">critical</text>
+<path d="M220 96L260 70L300 54L340 38L370 30V72L340 76L300 84L260 96L220 104z" fill="currentColor" fill-opacity=".12" stroke="none"/>
+<path class="dr" d="M30 112L60 100L90 108L120 94L150 102L180 88L220 100" stroke-width="2"/>
+<path d="M220 100L260 83L300 69L340 57L370 51" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="220" cy="100" r="4" fill="currentColor" stroke="none"/><circle cx="300" cy="69" r="11" stroke="#ff8a73" stroke-opacity=".5"/><circle cx="300" cy="69" r="4" fill="#ff8a73" stroke="none"/>
+<path d="M220 22v108" stroke-opacity=".25" stroke-dasharray="2 4"/><text x="226" y="28" fill="currentColor" stroke="none" font-family="JetBrains Mono,monospace" font-size="10" fill-opacity=".8">forecast</text></svg></div>
+    <div class="top"><div><p class="ctx">BUP CSE Fest 2026 Hackathon · top 50 of 400+</p><h3>FuelOps<span class="sub">A fuel supply decision platform</span></h3></div><span class="when">Sep 2026</span></div>
+    <ul class="txt">
+     <li>In a team of 4, I owned forecasting, risk and anomaly detection.</li>
+     <li>The forecast reached the simulator's noise floor, and a z-score detector caught an injected demand spike within 1 tick.</li>
+    </ul>
+    <div class="met">
+     <div><b>5.1%</b><span>forecast MAE</span></div>
+     <div><b>6.75–7.75 h</b><span>early warning before a station ran dry</span></div>
+     <div><b>0</b><span>false alarms</span></div>
+    </div>
+    <div class="foot"><div class="chips"><span>Python</span><span>Next.js</span><span>PostgreSQL</span><span>Grafana</span></div><div class="plinks"><a href="https://github.com/rashed-48/Bup-Hackathon" target="_blank" rel="noopener">Code</a></div></div>
+   </article>
+
+   <article class="card c5 rv" style="--d:90ms">
+    <div class="art"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="70" y="54" width="18" height="70" rx="2.5" fill="currentColor" fill-opacity="0.35" stroke="none"/><path d="M74 66h10" stroke="#0d1830" stroke-opacity=".6"/><rect x="93" y="40" width="22" height="84" rx="2.5" fill="currentColor" fill-opacity="0.6" stroke="none"/><path d="M97 52h14" stroke="#0d1830" stroke-opacity=".6"/><rect x="120" y="62" width="14" height="62" rx="2.5" fill="currentColor" fill-opacity="0.25" stroke="none"/><path d="M124 74h6" stroke="#0d1830" stroke-opacity=".6"/><rect x="139" y="32" width="26" height="92" rx="2.5" fill="currentColor" fill-opacity="0.8" stroke="none"/><path d="M143 44h18" stroke="#0d1830" stroke-opacity=".6"/><rect x="170" y="48" width="18" height="76" rx="2.5" fill="currentColor" fill-opacity="0.45" stroke="none"/><path d="M174 60h10" stroke="#0d1830" stroke-opacity=".6"/><rect x="193" y="58" width="20" height="66" rx="2.5" fill="currentColor" fill-opacity="0.3" stroke="none"/><path d="M197 70h12" stroke="#0d1830" stroke-opacity=".6"/><rect x="218" y="36" width="24" height="88" rx="2.5" fill="currentColor" fill-opacity="0.65" stroke="none"/><path d="M222 48h16" stroke="#0d1830" stroke-opacity=".6"/><rect x="247" y="52" width="16" height="72" rx="2.5" fill="currentColor" fill-opacity="0.4" stroke="none"/><path d="M251 64h8" stroke="#0d1830" stroke-opacity=".6"/><rect x="268" y="44" width="22" height="80" rx="2.5" fill="currentColor" fill-opacity="0.55" stroke="none"/><path d="M272 56h14" stroke="#0d1830" stroke-opacity=".6"/>
+<rect x="301" y="54" width="20" height="74" rx="2.5" transform="rotate(14 311 124)" fill="currentColor" fill-opacity=".9" stroke="none"/>
+<path d="M50 126H360" stroke-width="3" stroke-opacity=".6"/>
+<g transform="translate(300 22)"><rect width="74" height="30" rx="15" fill="#0d1830" stroke-opacity=".6"/><text x="37" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-family="JetBrains Mono,monospace" font-size="11">2.6 ms</text></g></svg></div>
+    <div class="top"><div><p class="ctx">Full-stack web</p><h3>Shelf<span class="sub">Peer-to-peer book lending</span></h3></div><span class="when">Oct 2026</span></div>
+    <ul class="txt">
+     <li>A book rental marketplace with search by price, rating and distance.</li>
+     <li>The rental and payment state machine is tested transition by transition, with unit, API and headless-browser suites in GitHub Actions CI.</li>
+     <li>Moved password hashing off the event loop.</li>
+    </ul>
+    <div class="met">
+     <div><b>630 → 2.6 ms</b><span>latency under 8 concurrent sign-ins</span></div>
+     <div><b>3</b><span>test suites in CI</span></div>
+    </div>
+    <div class="foot"><div class="chips"><span>React</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span></div><div class="plinks"><a href="https://shelf-he9s.onrender.com/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/rashed-48/dhardeoneo" target="_blank" rel="noopener">Code</a></div></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="experience" style="background:var(--bg2);border-block:1px solid var(--line)">
+ <div class="wrap">
+  <div class="sh rv"><div><p class="kick">Where I've worked</p><h2>Experience and leadership</h2></div></div>
+  <div class="xgrid">
+   <ol class="tl" style="list-style:none;margin:0">
+    <li class="rv"><span class="d">Nov 2026 – present</span><h3>Website Developer</h3><p class="org">MIST Computer Club</p>
+     <p class="x">Designing the club's contest rating system end to end. I researched and compared Elo against a half-life decay model, where older contest results count for less over time, to choose how ratings are calculated.</p>
+     <p class="x">Shipped a merged feature that lets admins delete individual form responses, and opened a PR adding radio-button questions to global forms.</p>
+     <a class="gh" href="https://github.com/istiaqueahmedarik/mcc_website" target="_blank" rel="noopener">Club website repository</a></li>
+    <li class="rv"><span class="d">June 2026</span><h3>Industrial Trainee</h3><p class="org">JB Connect Ltd</p>
+     <p class="x">Took part in tasks and projects, and learned how teams run AWS, CI/CD and ML systems in production and debug them.</p></li>
+   </ol>
+   <div class="side">
+    <ol class="tl" style="list-style:none;margin:0">
+     <li class="rv" style="--d:100ms"><span class="d">Leadership</span><h3>Director of Logistics and Event Management</h3><p class="org">MIST Computer Club</p>
+      <p class="x">Led logistics and event management for MIST-hosted and national programming and cybersecurity contests, organizing and volunteering across many events.</p></li>
+     <li class="rv" style="--d:160ms"><span class="d">Jul 2026 – present</span><h3>ASP.NET Full-Stack Development</h3><p class="org">CPS Academy, Batch 1</p>
+      <p class="x">Ongoing training in C#, ASP.NET Core and EF Core.</p></li>
+    </ol>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="skills">
+ <div class="wrap">
+  <div class="sh rv"><div><p class="kick">Toolbox</p><h2><span class="g">Skills</span></h2></div></div>
+  <div class="sgrid" id="sgrid"></div>
+ </div>
+</section>
+
+<section class="band" id="solving" style="background:var(--bg2);border-block:1px solid var(--line)">
+ <div class="wrap">
+  <div class="sh rv"><div><p class="kick">Competitive programming</p><h2>Problem solving and achievements</h2></div></div>
+  <div class="ps">
+   <div class="panel rv">
+    <div class="judge"><h3>Codeforces</h3><p class="n"><span data-n="246">246</span><small>solved</small></p><p class="meta"><a href="https://codeforces.com/profile/Rashed_islam" target="_blank" rel="noopener">Rashed_islam</a></p><div class="bar"><i style="--w:100%"></i></div></div>
+    <div class="judge"><h3>VJudge</h3><p class="n"><span data-n="236">236</span><small>solved</small></p><p class="meta">Across 13 online judges, including AtCoder, CSES, LightOJ, SPOJ and UVa · <a href="https://vjudge.net/user/Rashedul_Islam48" target="_blank" rel="noopener">Rashedul_Islam48</a></p><div class="bar"><i style="--w:95.9%"></i></div></div>
+    <div class="judge"><h3>CodeChef</h3><p class="n"><span class="stars" aria-label="2 stars">★★</span><small>rating 1404</small></p><p class="meta">5 rated contests · <a href="https://www.codechef.com/users/rashed_9048" target="_blank" rel="noopener">rashed_9048</a></p></div>
+   </div>
+   <div class="panel rv" style="--d:100ms">
+    <ul class="ach" id="ach"></ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="education">
+ <div class="wrap">
+  <div class="sh rv"><div><p class="kick">Foundations</p><h2>Education and certifications</h2></div></div>
+  <div class="edu">
+   <div class="panel rv">
+    <span class="d">2023 – June 2027 (expected)</span>
+    <h3>B.Sc. in Computer Science and Engineering</h3>
+    <p class="org">Military Institute of Science and Technology (MIST), Dhaka</p>
+    <div class="chips" id="course"></div>
+    <h4 class="ch">Certifications</h4>
+    <ul class="certs">
+     <li>Introduction to Deep Learning<span>Department of CSE, MIST · Jan 2026</span></li>
+     <li>Hands-on Ethical Hacking and Security Analysis<span>MIST Cybersecurity Club × Cyber Bangla</span></li>
+    </ul>
+   </div>
+   <div class="panel rv" style="--d:100ms">
+    <div class="sm"><span class="d">2021</span><h3>Higher Secondary Certificate, Science</h3><p>Notre Dame College, Dhaka · GPA 5.00 (Golden A+), General Grade Scholarship</p></div>
+    <div class="sm"><span class="d">2019</span><h3>Secondary School Certificate, Science</h3><p>Jalalabad Cantonment Public School &amp; College, Sylhet · GPA 5.00 (Golden A+), General Grade Scholarship</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band contact" id="contact">
+ <div class="au au1" aria-hidden="true" style="top:auto;bottom:-420px;right:auto;left:-200px"></div>
+ <div class="wrap">
+  <div class="rv">
+   <p class="kick">Contact</p>
+   <h2><span class="g">Get in touch</span></h2>
+   <p class="lede">I'm looking for software engineering roles. The quickest way to reach me is email, and my full CV has every detail in one place.</p>
+   <div class="cta"><a class="btn pri" href="Rashedul_Islam_CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>Download CV (PDF)</a></div>
+  </div>
+  <div class="clist rv" style="--d:100ms">
+   <a href="mailto:islamrashed2001@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><small>Email</small>islamrashed2001@gmail.com</span><span class="arr" aria-hidden="true">→</span></a>
+   <a href="https://www.linkedin.com/in/rashedul-islam-404a45214/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5V9h3zM6.5 7.7a1.7 1.7 0 110-3.5 1.7 1.7 0 010 3.5zM19 19h-3v-4.9c0-1.2 0-2.7-1.6-2.7s-1.9 1.3-1.9 2.6v5h-3V9h2.9v1.4c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.7z"/></svg><span><small>LinkedIn</small>rashedul-islam-404a45214</span><span class="arr" aria-hidden="true">→</span></a>
+   <a href="https://github.com/rashed-48" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 00-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 015.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0012 .5z"/></svg><span><small>GitHub</small>rashed-48</span><span class="arr" aria-hidden="true">→</span></a>
+   <a href="https://codeforces.com/profile/Rashed_islam" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 7.5A1.5 1.5 0 016 9v10.5A1.5 1.5 0 014.5 21h-3A1.5 1.5 0 010 19.5V9a1.5 1.5 0 011.5-1.5zm9-4.5A1.5 1.5 0 0115 4.5v15a1.5 1.5 0 01-1.5 1.5h-3A1.5 1.5 0 019 19.5v-15A1.5 1.5 0 0110.5 3zm9 7.5A1.5 1.5 0 0124 12v7.5a1.5 1.5 0 01-1.5 1.5h-3a1.5 1.5 0 01-1.5-1.5V12a1.5 1.5 0 011.5-1.5z"/></svg><span><small>Codeforces</small>Rashed_islam</span><span class="arr" aria-hidden="true">→</span></a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Rashedul Islam · Dhaka, Bangladesh</span><a href="#top">Back to top ↑</a></div></footer>
+
+<script>
+{
+const D=document,R=D.documentElement;
+R.classList.add('js');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ico={
+ code:'<path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/>',
+ web:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/>',
+ db:'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+ ai:'<circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4M5 5l3 3m8 8l3 3M5 19l3-3m8-8l3-3"/>',
+ chip:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4M2 15h4m12-6h4m-4 6h4"/>',
+ tool:'<path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>',
+ trophy:'<path d="M8 21h8m-4-4v4M7 4h10v5a5 5 0 01-10 0zM7 6H4a3 3 0 003 4m10-4h3a3 3 0 01-3 4"/>',
+ flag:'<path d="M4 22V4m0 0h13l-2 4 2 4H4"/>'
+};
+const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ico[k]}</svg>`;
+const skills=[
+ ['code','Languages',['C','C++','Java','Python','JavaScript','SQL','Assembly (x86)']],
+ ['web','Web and scripting',['React','Node.js','Express','FastAPI','Flask','Tailwind CSS','HTML','CSS','Bash','PL/SQL','LaTeX']],
+ ['db','Databases',['PostgreSQL','MySQL','Oracle','SQLite','MongoDB','Supabase']],
+ ['ai','AI, ML and data',['TensorFlow','Scikit-Learn','NumPy','Pandas','Matplotlib','Seaborn','Deep learning','Regression','SVM','Generative AI','RAG','LLM tool calling','Faster-Whisper','Sentence-Transformers','Demand forecasting']],
+ ['chip','Mobile, embedded and IoT',['Android SDK (Java)','ESP32','Arduino','Raspberry Pi','8086','MQTT']],
+ ['tool','Tools',['Git','GitHub Actions','Docker','Linux']]
+];
+D.getElementById('sgrid').innerHTML=skills.map(([k,h,l],i)=>`<div class="sk rv" style="--d:${(i%3)*80}ms"><h3>${svg(k)}${h}</h3><div class="chips">${l.map(s=>`<span>${s}</span>`).join('')}</div></div>`).join('');
+const ach=[
+ ['trophy','<strong>Top 50 of 400+ teams</strong>, BUP CSE Fest 2026 Hackathon (FuelOps)'],
+ ['trophy','<strong>11th place</strong>, Competitive Programming Contest, BUP CSE Tech Carnival 2025'],
+ ['flag','Competed in the <strong>ICPC Asia Dhaka Regional Preliminary</strong>, 2024 and 2025'],
+ ['flag','<strong>President\'s Scout Award</strong>, Bangladesh Scouts (2019)']
+];
+D.getElementById('ach').innerHTML=ach.map(([k,t])=>`<li>${svg(k)}<span>${t}</span></li>`).join('');
+const course=['Data Structures and Algorithms','Advanced Algorithms','Object Oriented Programming','Database Management Systems','Operating Systems','Computer Networks','Software Engineering','Compiler','Theory of Computation','Microprocessors and Microcontrollers','Computer Security','Artificial Intelligence','Machine Learning','Natural Language Processing','Internet of Things'];
+D.getElementById('mq').innerHTML=(t=>t+t)(['Python','C++','Java','React','Node.js','FastAPI','PostgreSQL','Docker','ESP32','MQTT','Android','LLM agents','TensorFlow','GitHub Actions','Linux'].map(x=>`<span>${x}</span>`).join(''));
+D.getElementById('course').innerHTML=course.map(c=>`<span>${c}</span>`).join('');
+
+/* scroll reveal + count up + bars */
+const fmt=n=>n.toLocaleString('en-US');
+const count=el=>{const to=+el.dataset.n;if(still){el.textContent=fmt(to);return}const t0=performance.now(),dur=1300;const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-(1-p)**3;el.textContent=fmt(Math.round(to*e));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const els=[...D.querySelectorAll('.rv,.bar')];
+if('IntersectionObserver' in window&&!still){
+ const io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;const t=e.target;t.classList.add('in');t.querySelectorAll('[data-n]').forEach(count);if(t.dataset.n)count(t);io.unobserve(t)}},{rootMargin:'0px 0px -8% 0px',threshold:.12});
+ els.forEach(e=>io.observe(e));
+}else els.forEach(e=>e.classList.add('in'));
+
+/* card spotlight */
+D.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+
+/* cursor glow + terminal tilt (fine pointers only) */
+if(!still&&matchMedia('(pointer:fine)').matches){
+ const cg=D.getElementById('cg'),tw=D.querySelector('.tw');
+ addEventListener('pointermove',e=>{cg.style.opacity=1;cg.style.transform=`translate(${e.clientX}px,${e.clientY}px)`;
+  if(tw){const r=tw.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;if(Math.abs(x)<1&&Math.abs(y)<1){tw.style.setProperty('--ry',(x*6).toFixed(2)+'deg');tw.style.setProperty('--rx',(-y*6).toFixed(2)+'deg')}else{tw.style.setProperty('--ry','0deg');tw.style.setProperty('--rx','0deg')}}},{passive:true});
+}
+/* nav state + progress */
+const nav=D.getElementById('nav'),prog=D.getElementById('prog');
+const links=[...D.querySelectorAll('.links a')];
+const secs=links.map(a=>D.querySelector(a.getAttribute('href')));
+let tick=false;
+const onScroll=()=>{tick=false;const y=scrollY,h=R.scrollHeight-innerHeight;nav.classList.toggle('sc',y>8);prog.style.transform=`scaleX(${h>0?y/h:0})`;let cur=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<innerHeight*.4)cur=i});links.forEach((a,i)=>a.classList.toggle('on',i===cur))};
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+onScroll();
+
+/* terminal typing */
+const tb=D.getElementById('tb');
+if(!still&&tb){
+ tb.style.minHeight=tb.offsetHeight+'px';
+ const lines=[...tb.children];
+ const cmds=lines.map(l=>{const t=l.querySelector('.t');return t?t.textContent:null});
+ lines.forEach(l=>{l.classList.add('hide');const t=l.querySelector('.t');if(t)t.textContent=''});
+ const cur=tb.querySelector('.cur');
+ const wait=ms=>new Promise(r=>setTimeout(r,ms));
+ (async()=>{
+  await wait(450);
+  for(let i=0;i<lines.length;i++){
+   const l=lines[i];l.classList.remove('hide');
+   if(cmds[i]!==null){const t=l.querySelector('.t');t.after(cur);for(const ch of cmds[i]){t.textContent+=ch;await wait(38+Math.random()*45)}await wait(260)}
+   else await wait(170);
+  }
+ })();
+}
+}
+</script>
+</body>
+</html>
